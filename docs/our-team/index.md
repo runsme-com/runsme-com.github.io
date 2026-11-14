@@ -11,7 +11,7 @@ next:
  * @Author: Skixkk skixkk7@gmail.com
  * @Date: 2026-08-14 19:23:30
  * @LastEditors: Skixkk <166358870+Skixkk@users.noreply.github.com>
- * @LastEditTime: 2026-10-10 20:31:42
+ * @LastEditTime: 2026-11-14 23:55:17
  * @FilePath: \merchant-admin\docs\our-team\index.md
  * @Description: file
 -->
@@ -66,6 +66,14 @@ const members = [
     title: 'ML',
     links: [
       { icon: 'github', link: 'https://github.com/jiayunchao1017' },
+    ]
+  },
+  {
+    avatar: 'https://avatars.githubusercontent.com/u/251308780?v=4',
+    name: 'weizhonghao',
+    title: 'Algorithm Engineer',
+    links: [
+      { icon: 'github', link: 'https://github.com/weizhonghaohelper' },
     ]
   },
 ]
